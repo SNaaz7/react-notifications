@@ -4,9 +4,9 @@
   "description": "Notification component for ReactJS",
   "main": "lib/index.js",
   "scripts": {
-    "start": "NODE_ENV=development babel-node example/webpack.server.js --hot",
+    "start": "node init && NODE_ENV=development babel-node example/webpack.server.js --hot",
     "lint": "NODE_ENV=development eslint .",
-    "build": "NODE_ENV=production gulp build"
+    "build": "node init && NODE_ENV=production gulp build"
   },
   "keywords": [
     "react-component",
